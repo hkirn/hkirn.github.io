@@ -145,45 +145,18 @@ section.project.alt { background: var(--surface); border-top: 1px solid var(--bo
   color: #5d4a12; font-size: .92rem; margin-top: 28px;
 }
 
-/* ---------- Phone mockup (Wattfish) ---------- */
-.phone-stage { display: flex; justify-content: center; gap: 28px; }
+/* ---------- Phone frames (Wattfish screenshots) ---------- */
+.phone-stage { display: flex; justify-content: center; align-items: flex-start; gap: 28px; }
 .phone {
-  width: 270px; height: 560px; border-radius: 40px; padding: 12px; flex: none;
+  width: 260px; border-radius: 36px; padding: 10px; flex: none; margin: 0;
   background: #11161d; box-shadow: 0 30px 60px rgba(10, 30, 60, .30);
 }
-.phone.small { width: 230px; height: 480px; margin-top: 60px; }
-.screen {
-  height: 100%; border-radius: 30px; overflow: hidden; position: relative; color: #fff;
-  background: radial-gradient(130% 80% at 0% 0%, #2b6fb7 0%, #173a63 45%, #0c1a2c 100%);
-  padding: 34px 20px 20px; font-size: 13px;
-}
-.screen .title { text-align: right; font-size: 18px; color: #9fd8ff; margin-bottom: 6px; }
-.screen .sub { text-align: right; font-size: 12px; color: rgba(255, 255, 255, .55); margin-bottom: 22px; }
-.ring {
-  width: 150px; height: 150px; margin: 0 auto 10px; border-radius: 50%;
-  background: conic-gradient(#5fe0c4 0 78%, rgba(255, 255, 255, .12) 78% 100%);
-  display: grid; place-items: center;
-}
-.ring div {
-  width: 124px; height: 124px; border-radius: 50%; background: #13294a;
-  display: grid; place-items: center; text-align: center; line-height: 1.1;
-}
-.ring b { font-size: 34px; font-weight: 300; }
-.ring small { display: block; font-size: 11px; color: rgba(255, 255, 255, .6); margin-top: 4px; }
-.range { text-align: center; color: #9fd8ff; margin-bottom: 18px; }
-.sect { font-size: 11px; color: #9fd8ff; text-align: right; border-bottom: 1px solid rgba(159, 216, 255, .25); padding-bottom: 3px; margin: 14px 0 10px; }
-.btnrow { display: flex; gap: 6px; }
-.btnrow span { flex: 1; text-align: center; padding: 8px 0; border-radius: 8px; background: rgba(255, 255, 255, .10); font-size: 11.5px; }
-.row { display: flex; justify-content: space-between; padding: 4px 0; color: rgba(255, 255, 255, .85); }
-.row i { font-style: normal; color: rgba(255, 255, 255, .55); }
-.temp { text-align: center; font-size: 44px; font-weight: 200; margin: 18px 0 4px; }
-.slider { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .15); position: relative; margin: 12px 0 18px; }
-.slider::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 55%; border-radius: 2px; background: #9fd8ff; }
-.toggle { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; }
-.toggle em { width: 30px; height: 16px; border-radius: 8px; background: rgba(255, 255, 255, .2); position: relative; }
-.toggle em.on { background: #5fe0c4; }
-.toggle em::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; }
-.toggle em.on::after { left: 16px; }
+.phone img { width: 100%; border-radius: 27px; }
+.phone.small { width: 220px; margin-top: 70px; }
+.phone-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 8px; }
+.phone-gallery figure { margin: 0; width: 240px; text-align: center; }
+.phone-gallery .phone { width: 100%; }
+.phone-gallery figcaption { font-size: .9rem; color: var(--muted); margin-top: 14px; }
 
 /* ---------- About & footer ---------- */
 .about { padding: 96px 0; }
@@ -202,7 +175,8 @@ footer p { margin: 4px 0; }
   .split, .split.reverse, .about .box { grid-template-columns: 1fr; }
   .split.reverse > :first-child { order: 0; }
   .gallery { grid-template-columns: 1fr; }
-  .phone.small { display: none; }
+  .phone-stage { flex-wrap: wrap; }
+  .phone.small { margin-top: 0; }
   nav a.link { display: none; }
   .about .box { padding: 32px; }
 }
@@ -323,34 +297,9 @@ footer p { margin: 4px 0; }
     </div>
 
     <div class="split reverse">
-      <div class="phone-stage" aria-label="Darstellung der Wattfish-Oberfläche mit Beispielwerten">
-        <div class="phone">
-          <div class="screen">
-            <div class="title">Mein MG4</div>
-            <div class="sub">MG4 Electric</div>
-            <div class="ring"><div><span><b>78 %</b><small>Ladestand</small></span></div></div>
-            <div class="range">312 km Reichweite</div>
-            <div class="sect">Zugang</div>
-            <div class="btnrow"><span>Abschließen</span><span>Öffnen</span><span>Heckklappe</span></div>
-            <div class="sect">Status</div>
-            <div class="row"><i>Zentralverriegelung</i>verriegelt</div>
-            <div class="row"><i>Türen</i>geschlossen</div>
-            <div class="row"><i>Innenraum</i>6 °C</div>
-            <div class="row"><i>12-V-Batterie</i>12,6 V</div>
-          </div>
-        </div>
-        <div class="phone small">
-          <div class="screen">
-            <div class="title">Klima &amp; Heizung</div>
-            <div class="temp">21 °C</div>
-            <div class="slider"></div>
-            <div class="btnrow"><span>Start</span><span>Enteisen</span></div>
-            <div class="sect">Heizung</div>
-            <div class="toggle">Sitz Fahrer<em class="on"></em></div>
-            <div class="toggle">Lenkrad<em class="on"></em></div>
-            <div class="toggle">Heckscheibe<em></em></div>
-          </div>
-        </div>
+      <div class="phone-stage">
+        <figure class="phone"><img src="assets/wattfish/vehicle.jpg" alt="Wattfish: Fahrzeugseite mit Ladestand 82 %, Reichweite, Zugang und Status" loading="lazy"></figure>
+        <figure class="phone small"><img src="assets/wattfish/climate.jpg" alt="Wattfish: Klima &amp; Heizung mit Temperatur, Gebläse und Heizungsschaltern" loading="lazy"></figure>
       </div>
       <ul class="features">
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M13 9l-3 3h4l-3 3"/></svg></div>
@@ -373,6 +322,12 @@ footer p { margin: 4px 0; }
       <div><b>Offen für mehr</b><p>Herstellerunabhängiger Aufbau – weitere Marken lassen sich als Provider ergänzen.</p></div>
     </div>
 
+    <div class="phone-gallery">
+      <figure><div class="phone"><img src="assets/wattfish/cover.jpg" alt="Wattfish-Cover auf dem Startbildschirm mit Ladestand, Reichweite und Ladestatus" loading="lazy"></div><figcaption>Cover: Ladestand direkt auf dem Startbildschirm</figcaption></figure>
+      <figure><div class="phone"><img src="assets/wattfish/settings.jpg" alt="Wattfish: Einstellungen mit Fahrzeugdaten und Sicherheitscode" loading="lazy"></div><figcaption>Einstellungen mit Sicherheitscode</figcaption></figure>
+    </div>
+    <p class="caption" style="text-align:center">Screenshots von einem echten MG4 Electric unter Sailfish OS 5; die Fahrgestellnummer ist unkenntlich gemacht.</p>
+
     <div class="cta">
       <a class="btn primary" href="https://github.com/hkirn/Wattfish-MG/releases">⬇ Aktuelle Version herunterladen</a>
       <a class="btn secondary" href="https://github.com/hkirn/Wattfish-MG">Quellcode auf GitHub</a>
@@ -383,7 +338,7 @@ footer p { margin: 4px 0; }
       <span>Demo-Fahrzeug zum Ausprobieren ohne Auto</span>
     </div>
     <p class="note">Wattfish ist ein inoffizielles Projekt und steht in keiner Verbindung zu SAIC Motor, MG oder Jolla.
-      Es nutzt eine inoffizielle Schnittstelle, die sich jederzeit ändern kann. Die Darstellung oben zeigt Beispielwerte.</p>
+      Es nutzt eine inoffizielle Schnittstelle, die sich jederzeit ändern kann.</p>
   </div>
 </section>
 
@@ -393,8 +348,8 @@ footer p { margin: 4px 0; }
     <div class="box">
       <div>
         <h2>Über mich</h2>
-        <p>Ich bin Holger Kirn und entwickle in meiner Freizeit Software, die ich selbst gern benutzen möchte.
-          Bahnhofsblick entstand 2022 als Lernprojekt während meiner Weiterbildung zum Software Engineer und hat
+        <p>Ich bin Holger Kirn, Software Engineer (B.Sc.), und entwickle in meiner Freizeit Software, die ich
+          selbst gern benutzen möchte. Bahnhofsblick entstand 2022 als Lernprojekt während meiner Weiterbildung und hat
           2026 ein großes Facelift bekommen. Wattfish ist entstanden, weil es für Sailfish OS keine App für mein
           Elektroauto gab.</p>
         <p>Ideen, Fehlermeldungen und Beiträge sind herzlich willkommen – am einfachsten über die Issues auf GitHub.</p>
@@ -415,6 +370,7 @@ footer p { margin: 4px 0; }
       (<a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – 2.0</a>) sowie
       Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>.</p>
     <p>MG, iSMART und Sailfish OS sind Marken ihrer jeweiligen Inhaber.</p>
+    <p><a href="impressum.html">Impressum &amp; Datenschutz</a></p>
   </div>
 </footer>
 
