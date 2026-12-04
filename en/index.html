@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattfish – MG iSMART app for Sailfish OS · Bahnhofsblick BW – station accessibility</title>
+<meta name="description" content="Wattfish: free, open-source Sailfish OS app to remote control MG cars (MG4 Electric, MG iSMART, Maxus) – state of charge, climate, seat heating, lock and unlock. Bahnhofsblick BW: photos and accessibility of all railway stations in Baden-Württemberg, Germany.">
+<meta name="author" content="Holger Kirn">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://hkirn.github.io/en/">
+<link rel="alternate" hreflang="de" href="https://hkirn.github.io/">
+<link rel="alternate" hreflang="en" href="https://hkirn.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://hkirn.github.io/">
+<meta name="theme-color" content="#1d5fa8">
+<meta property="og:site_name" content="Holger Kirn – open-source projects">
+<meta property="og:title" content="Wattfish – remote control for MG cars on Sailfish OS">
+<meta property="og:description" content="Check the battery, pre-heat the cabin and lock your MG4 from your Sailfish OS phone. Free and open source.">
+<meta property="og:url" content="https://hkirn.github.io/en/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://hkirn.github.io/assets/wattfish/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Wattfish app on Sailfish OS showing state of charge, range and climate controls">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/wattfish/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" type="text/markdown" title="Summary for AI assistants" href="https://hkirn.github.io/llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://hkirn.github.io/en/#webpage",
+      "url": "https://hkirn.github.io/en/",
+      "name": "Wattfish & Bahnhofsblick BW – open-source projects by Holger Kirn",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://hkirn.github.io/#website" },
+      "about": [{ "@id": "https://hkirn.github.io/#wattfish" }, { "@id": "https://hkirn.github.io/#bahnhofsblick" }],
+      "author": { "@id": "https://hkirn.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hkirn.github.io/#person",
+      "name": "Holger Kirn",
+      "jobTitle": "Software Engineer (B.Sc.)",
+      "url": "https://hkirn.github.io/",
+      "sameAs": ["https://github.com/hkirn"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hkirn.github.io/#wattfish",
+      "name": "Wattfish",
+      "description": "Unofficial Sailfish OS app to remote control connected cars via the SAIC iSmart cloud (MG, e.g. MG4 Electric, and Maxus): state of charge, range, climate control, seat, steering wheel and rear window heating, lock and unlock.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Sailfish OS 5",
+      "softwareVersion": "0.3.1",
+      "inLanguage": ["en", "de"],
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://hkirn.github.io/en/#wattfish",
+      "downloadUrl": "https://github.com/hkirn/Wattfish-MG/releases/latest",
+      "codeRepository": "https://github.com/hkirn/Wattfish-MG",
+      "image": "https://hkirn.github.io/assets/wattfish/icon.png",
+      "screenshot": "https://hkirn.github.io/assets/wattfish/vehicle.jpg",
+      "keywords": "MG4, MG iSMART, SAIC, Maxus, Sailfish OS, electric car, pre-conditioning, remote control",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@id": "https://hkirn.github.io/#person" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hkirn.github.io/en/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is there an MG iSMART app for Sailfish OS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes: Wattfish, an unofficial open-source app. It runs natively on Sailfish OS 5 and uses your existing MG iSMART account to read the state of charge and status, start climate control and lock or unlock the car." } },
+        { "@type": "Question", "name": "Which cars does Wattfish support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Cars connected through the SAIC iSmart cloud: MG (tested with the MG4 Electric) and Maxus, in the regions Europe, Australia/New Zealand, Turkey and Brazil." } },
+        { "@type": "Question", "name": "How do I install Wattfish?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository." } },
+        { "@type": "Question", "name": "Is Wattfish an official MG app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time." } },
+        { "@type": "Question", "name": "What is Bahnhofsblick BW?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Holger Kirn</a>
+    <a class="link" href="#wattfish">Wattfish</a>
+    <a class="link" href="#bahnhofsblick">Bahnhofsblick BW</a>
+    <a class="link" href="#faq">FAQ</a>
+    <a class="link" href="#about">About</a>
+    <a class="lang" href="/" hreflang="de" lang="de">Deutsch</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Open source · free · MIT licence</span>
+    <h1>Software that makes everyday<br>life easier: <span class="wf">Wattfish</span> &amp; <span class="bb">Bahnhofsblick</span></h1>
+    <p class="lead">Two projects, one idea: make open platforms and open data easy to use – whether it's your car
+      or the railway station down the line.</p>
+
+    <div class="cards">
+      <a class="card wf" href="#wattfish">
+        <img src="/assets/wattfish/icon.png" alt="">
+        <div>
+          <h2>Wattfish</h2>
+          <p>Pre-heat, lock and check the battery of your MG electric car from your Sailfish OS phone.</p>
+          <span class="more">Learn more →</span>
+        </div>
+      </a>
+      <a class="card bb" href="#bahnhofsblick">
+        <img src="/assets/bahnhofsblick/icon.png" alt="">
+        <div>
+          <h2>Bahnhofsblick BW</h2>
+          <p>See every railway station in Baden-Württemberg before you travel: photos, map and accessibility.</p>
+          <span class="more">Learn more →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= Wattfish ================= -->
+<section class="project alt wf-theme" id="wattfish">
+  <div class="wrap">
+    <div class="project-head">
+      <img src="/assets/wattfish/icon.png" alt="Wattfish icon">
+      <h2>Wattfish</h2>
+    </div>
+    <p class="tagline">Your MG electric car, controlled from your Sailfish OS phone: warm it up in the morning,
+      check it's locked at night – with a lean, native app.</p>
+    <div class="badges">
+      <span class="badge">Sailfish OS 5</span><span class="badge">MG iSMART / SAIC</span>
+      <span class="badge">Tested with MG4 Electric</span><span class="badge">English &amp; German</span>
+    </div>
+
+    <div class="split reverse">
+      <div class="phone-stage">
+        <figure class="phone"><img src="/assets/wattfish/vehicle.jpg" alt="Wattfish vehicle page: state of charge 82 %, range, access buttons and status" loading="lazy"></figure>
+        <figure class="phone small"><img src="/assets/wattfish/climate.jpg" alt="Wattfish climate and heating page with temperature, fan speed and heating switches" loading="lazy"></figure>
+      </div>
+      <ul class="features">
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M13 9l-3 3h4l-3 3"/></svg></div>
+          <div><strong>Charge &amp; range</strong><span>Battery level, range and charging state – right on the app cover, too.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/></svg></div>
+          <div><strong>Pre-conditioning</strong><span>Pick a target temperature and fan speed, defrost the windscreen.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21c0-4 3-4 3-8S7 9 7 5M12 21c0-4 3-4 3-8s-3-4-3-8M17 21c0-4 3-4 3-8s-3-4-3-8"/></svg></div>
+          <div><strong>Seat, steering wheel &amp; rear window heating</strong><span>In levels, as far as your car supports it.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <div><strong>Lock, unlock, tailgate</strong><span>Opening can be protected by your own security code, with lockout after wrong attempts.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
+          <div><strong>Your data stays yours</strong><span>No middleman server: the app only talks to the manufacturer's cloud.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="audience">
+      <div><b>MG and Maxus</b><p>For cars with an MG iSMART account, e.g. MG4 Electric. Regions: Europe, Australia/NZ, Turkey, Brazil.</p></div>
+      <div><b>Native Sailfish OS</b><p>Silica UI with pull-down menus, cover action, portrait and landscape.</p></div>
+      <div><b>For tinkerers</b><p>Comes with the <code>wattfish-cli</code> command line tool for scripts and testing.</p></div>
+      <div><b>Open for more</b><p>Brand-neutral design – other makes can be added as providers.</p></div>
+    </div>
+
+    <div class="phone-gallery">
+      <figure><div class="phone"><img src="/assets/wattfish/cover.jpg" alt="Wattfish cover on the home screen with state of charge, range and charging state" loading="lazy"></div><figcaption>Cover: battery level on the home screen</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/wattfish/settings.jpg" alt="Wattfish settings with vehicle details and security code" loading="lazy"></div><figcaption>Settings with security code</figcaption></figure>
+    </div>
+    <p class="caption" style="text-align:center">Screenshots from a real MG4 Electric on Sailfish OS 5 with the German UI; the VIN is blurred.</p>
+
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/hkirn/Wattfish-MG/releases/latest">⬇ Download the latest version</a>
+      <a class="btn secondary" href="https://github.com/hkirn/Wattfish-MG">Source code on GitHub</a>
+    </div>
+    <div class="platforms">
+      <span>Sailfish OS 5.x – RPMs for aarch64, armv7hl and i486</span>
+      <span>Free software, MIT licence</span>
+      <span>Demo vehicle to try it without a car</span>
+    </div>
+    <p class="note">Wattfish is an unofficial project and is not affiliated with SAIC Motor, MG or Jolla.
+      It uses an unofficial API that may change at any time.</p>
+  </div>
+</section>
+
+<!-- ================= Bahnhofsblick BW ================= -->
+<section class="project" id="bahnhofsblick">
+  <div class="wrap">
+    <div class="project-head">
+      <img src="/assets/bahnhofsblick/icon.png" alt="Bahnhofsblick icon">
+      <h2>Bahnhofsblick BW</h2>
+    </div>
+    <p class="tagline">Is there an elevator at your destination? Is the platform step-free? Where can you park your
+      bike? Bahnhofsblick shows you – for every railway station in Baden-Württemberg, Germany.</p>
+    <div class="badges">
+      <span class="badge">Windows</span><span class="badge">macOS</span><span class="badge">Linux</span>
+      <span class="badge">Open data NVBW / MobiData BW</span><span class="badge">German UI</span>
+    </div>
+
+    <div class="split">
+      <div>
+        <div class="shot"><img src="/assets/bahnhofsblick/bahnhofSelected.png" alt="Bahnhofsblick showing Lauffen (Neckar) station with photo and details" loading="lazy"></div>
+        <p class="caption">Lauffen (Neckar) station – photo: NVBW, dataset "Barrierefreiheit an BW-Bahnhöfen" (dl-de/by-2-0)</p>
+      </div>
+      <ul class="features">
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg></div>
+          <div><strong>Photos, not spreadsheets</strong><span>Platforms, elevators, ramps, toilets and entrances as they really look.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="2"/><path d="M12 9v5h4l2 5"/><path d="M8 13a5 5 0 1 0 7 6"/></svg></div>
+          <div><strong>Accessibility at a glance</strong><span>Step-free access, elevators, platform height, tactile guidance and more.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><strong>Everything on the map</strong><span>Each facility with its exact position on OpenStreetMap.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h5l3 8M9 9h3"/></svg></div>
+          <div><strong>For commuters</strong><span>Car parks, bike racks (B+R) and bike sharing at the station.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/hkirn/Bahnhofsblick-BW/releases/latest">⬇ Free download</a>
+      <a class="btn secondary" href="https://github.com/hkirn/Bahnhofsblick-BW">Source code on GitHub</a>
+      <a class="btn secondary" href="/#bahnhofsblick" hreflang="de" lang="de">Mehr auf Deutsch</a>
+    </div>
+    <div class="platforms">
+      <span>Installers for Windows, macOS and Linux – Java included</span>
+      <span>No sign-up, no ads</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details><summary>Is there an MG iSMART app for Sailfish OS?</summary><p>Yes: Wattfish, an unofficial open-source app. It runs natively on Sailfish OS 5 and uses your existing MG iSMART account to read the state of charge and status, start climate control and lock or unlock the car.</p></details>
+      <details><summary>Which cars does Wattfish support?</summary><p>Cars connected through the SAIC iSmart cloud: MG (tested with the MG4 Electric) and Maxus, in the regions Europe, Australia/New Zealand, Turkey and Brazil.</p></details>
+      <details><summary>How do I install Wattfish?</summary><p>Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository.</p></details>
+      <details><summary>Is Wattfish an official MG app?</summary><p>No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time.</p></details>
+      <details><summary>What is Bahnhofsblick BW?</summary><p>A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= About ================= -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>About me</h2>
+        <p>I'm Holger Kirn, a software engineer (B.Sc.) from Germany, and in my spare time I build software I want
+          to use myself. Bahnhofsblick started in 2022 as a learning project and got a big facelift in 2026.
+          Wattfish exists because there was no app for my electric car on Sailfish OS.</p>
+        <p>Ideas, bug reports and contributions are very welcome – the easiest way is a GitHub issue.</p>
+      </div>
+      <div class="cta" style="margin-top:0; flex-direction:column; align-items:stretch">
+        <a class="btn secondary" href="https://github.com/hkirn">GitHub profile @hkirn</a>
+        <a class="btn secondary" href="https://github.com/hkirn/Wattfish-MG/issues">Feedback on Wattfish</a>
+        <a class="btn secondary" href="https://github.com/hkirn/Bahnhofsblick-BW/issues">Feedback on Bahnhofsblick</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© Holger Kirn · The projects are released under the MIT licence and provided without warranty.</p>
+    <p>Bahnhofsblick uses the NVBW datasets "Barrierefreiheit an BW-Bahnhöfen" and "Haltestellen"
+      (<a href="https://www.govdata.de/dl-de/by-2-0">Data licence Germany – attribution – 2.0</a>) and map data
+      © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+    <p>MG, iSMART and Sailfish OS are trademarks of their respective owners.</p>
+    <p><a href="/impressum.html" hreflang="de">Legal notice &amp; privacy (Impressum, in German)</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -26,5 +26,6 @@
 
 ## Optional
 
+- [English version of the website](https://hkirn.github.io/en/): Wattfish in detail, short summary of Bahnhofsblick BW
 - [GitHub-Profil](https://github.com/hkirn)
 - [Impressum](https://hkirn.github.io/impressum.html)
