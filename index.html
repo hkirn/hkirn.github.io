@@ -3,13 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Holger Kirn – Bahnhofsblick BW &amp; Wattfish</title>
-<meta name="description" content="Open-Source-Projekte von Holger Kirn: Bahnhofsblick BW zeigt Fotos, Lage und Barrierefreiheit der Bahnhöfe in Baden-Württemberg. Wattfish steuert MG-Elektroautos von Sailfish OS aus.">
+<title>Bahnhofsblick BW – Barrierefreiheit an Bahnhöfen · Wattfish – MG-App für Sailfish OS</title>
+<meta name="description" content="Bahnhofsblick BW: kostenlose App für Windows, macOS und Linux mit Fotos, Karte und Barrierefreiheit (Aufzug, stufenfreier Zugang) aller Bahnhöfe in Baden-Württemberg. Wattfish: MG4 &amp; MG iSMART fernsteuern unter Sailfish OS.">
+<meta name="author" content="Holger Kirn">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://hkirn.github.io/">
+<meta name="theme-color" content="#0b6bdc">
+<meta property="og:site_name" content="Holger Kirn – Open-Source-Projekte">
 <meta property="og:title" content="Bahnhofsblick BW &amp; Wattfish – Open-Source-Projekte von Holger Kirn">
-<meta property="og:description" content="Bahnhöfe in BW vorab ansehen – und das E-Auto vom Sailfish-Handy aus vorheizen.">
+<meta property="og:description" content="Bahnhöfe in Baden-Württemberg vorab ansehen: Fotos, Lage, Aufzüge und Barrierefreiheit – und das MG-Elektroauto vom Sailfish-Handy aus vorheizen.">
+<meta property="og:url" content="https://hkirn.github.io/">
+<meta property="og:locale" content="de_DE">
 <meta property="og:image" content="https://hkirn.github.io/assets/bahnhofsblick/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Bahnhofsblick BW: Bahnhof Lauffen (Neckar) mit Foto und Angaben zur Ausstattung">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/bahnhofsblick/icon.png">
+<link rel="alternate" type="text/markdown" title="Zusammenfassung für KI-Assistenten" href="https://hkirn.github.io/llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://hkirn.github.io/#website",
+      "url": "https://hkirn.github.io/",
+      "name": "Holger Kirn – Open-Source-Projekte",
+      "inLanguage": "de",
+      "publisher": { "@id": "https://hkirn.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hkirn.github.io/#person",
+      "name": "Holger Kirn",
+      "jobTitle": "Software Engineer (B.Sc.)",
+      "url": "https://hkirn.github.io/",
+      "sameAs": ["https://github.com/hkirn"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hkirn.github.io/#bahnhofsblick",
+      "name": "Bahnhofsblick BW",
+      "alternateName": "SimpleOpenDataViewerFx",
+      "description": "Desktop-App, die den offenen Datensatz „Barrierefreiheit an BW-Bahnhöfen“ der NVBW / MobiData BW anzeigt: Fotos, OpenStreetMap-Karte und Details zu Bahnsteigen, Aufzügen, Rampen, Toiletten, Parkplätzen und Fahrradabstellanlagen aller Bahnhöfe in Baden-Württemberg.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareVersion": "1.0.0",
+      "inLanguage": "de",
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://hkirn.github.io/#bahnhofsblick",
+      "downloadUrl": "https://github.com/hkirn/Bahnhofsblick-BW/releases/latest",
+      "codeRepository": "https://github.com/hkirn/Bahnhofsblick-BW",
+      "image": "https://hkirn.github.io/assets/bahnhofsblick/icon.png",
+      "screenshot": "https://hkirn.github.io/assets/bahnhofsblick/bahnhofSelected.png",
+      "keywords": "Barrierefreiheit, Bahnhof, Baden-Württemberg, Aufzug, stufenfreier Zugang, Rollstuhl, Open Data, NVBW, MobiData BW",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@id": "https://hkirn.github.io/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hkirn.github.io/#wattfish",
+      "name": "Wattfish",
+      "description": "Inoffizielle Sailfish-OS-App zur Fernsteuerung vernetzter Autos über die SAIC-iSmart-Cloud (MG, z. B. MG4 Electric, und Maxus): Ladestand, Reichweite, Klimatisierung, Sitz- und Lenkradheizung, Verriegeln und Entriegeln.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Sailfish OS 5",
+      "softwareVersion": "0.3.1",
+      "inLanguage": ["de", "en"],
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://hkirn.github.io/#wattfish",
+      "downloadUrl": "https://github.com/hkirn/Wattfish-MG/releases/latest",
+      "codeRepository": "https://github.com/hkirn/Wattfish-MG",
+      "image": "https://hkirn.github.io/assets/wattfish/icon.png",
+      "screenshot": "https://hkirn.github.io/assets/wattfish/vehicle.jpg",
+      "keywords": "MG4, MG iSMART, SAIC, Maxus, Sailfish OS, Elektroauto, Vorklimatisierung, Fernsteuerung",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@id": "https://hkirn.github.io/#person" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hkirn.github.io/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Wie finde ich heraus, ob ein Bahnhof in Baden-Württemberg barrierefrei ist?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mit der kostenlosen App Bahnhofsblick BW: Bahnhof suchen, dann Aufzüge, Rampen, Bahnsteige, Zugänge und Toiletten mit Fotos, Angaben und Kartenposition ansehen. Grundlage ist der offene Datensatz „Barrierefreiheit an BW-Bahnhöfen“ der NVBW." } },
+        { "@type": "Question", "name": "Woher stammen die Daten von Bahnhofsblick BW?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Aus den offenen Datensätzen „Barrierefreiheit an BW-Bahnhöfen“ und „Haltestellen“ der NVBW (Nahverkehrsgesellschaft Baden-Württemberg), veröffentlicht über MobiData BW unter der Datenlizenz Deutschland – Namensnennung 2.0. Die App lädt sie bei jedem Start direkt von der NVBW." } },
+        { "@type": "Question", "name": "Ist Bahnhofsblick BW kostenlos und auf welchen Systemen läuft es?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja, Bahnhofsblick BW ist kostenlos und Open Source (MIT-Lizenz). Es gibt Installer mit eingebautem Java für Windows (.msi), macOS mit Apple-Prozessor (.dmg) und Linux (.deb, .rpm) sowie JAR-Dateien für alle Systeme." } },
+        { "@type": "Question", "name": "Gibt es eine MG-iSMART-App für Sailfish OS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja, die inoffizielle Open-Source-App Wattfish. Sie läuft nativ unter Sailfish OS 5 und nutzt das vorhandene MG-iSMART-Konto, um Ladestand und Status abzurufen, das Auto zu klimatisieren und zu ver- oder entriegeln." } },
+        { "@type": "Question", "name": "Welche Fahrzeuge unterstützt Wattfish?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fahrzeuge, die über die SAIC-iSmart-Cloud angebunden sind, also MG (getestet mit dem MG4 Electric) und Maxus. Unterstützt werden die Regionen Europa, Australien/Neuseeland, Türkei und Brasilien." } },
+        { "@type": "Question", "name": "Ist Wattfish eine offizielle App von MG?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nein. Wattfish ist ein privates Open-Source-Projekt ohne Verbindung zu SAIC Motor, MG oder Jolla und nutzt eine inoffizielle Schnittstelle, die sich jederzeit ändern kann." } }
+      ]
+    }
+  ]
+}
+</script>
 <style>
 :root {
   --bg: #f6f8fb;
@@ -158,6 +252,14 @@ section.project.alt { background: var(--surface); border-top: 1px solid var(--bo
 .phone-gallery .phone { width: 100%; }
 .phone-gallery figcaption { font-size: .9rem; color: var(--muted); margin-top: 14px; }
 
+/* ---------- FAQ ---------- */
+.faq { padding: 24px 0 0; }
+.faq h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin: 0 0 28px; }
+.faq-list { display: grid; gap: 12px; }
+.faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; }
+.faq summary { font-weight: 600; cursor: pointer; }
+.faq details p { margin: 10px 0 0; color: var(--muted); }
+
 /* ---------- About & footer ---------- */
 .about { padding: 96px 0; }
 .about .box {
@@ -189,6 +291,7 @@ footer p { margin: 4px 0; }
     <a class="brand" href="#top">Holger Kirn</a>
     <a class="link" href="#bahnhofsblick">Bahnhofsblick BW</a>
     <a class="link" href="#wattfish">Wattfish</a>
+    <a class="link" href="#faq">FAQ</a>
     <a class="link" href="#ueber-mich">Über mich</a>
   </div>
 </nav>
@@ -269,7 +372,7 @@ footer p { margin: 4px 0; }
     <p class="caption">Fotos: NVBW, Datensatz „Barrierefreiheit an BW-Bahnhöfen“ (dl-de/by-2-0); Karte © OpenStreetMap-Mitwirkende.</p>
 
     <div class="cta">
-      <a class="btn primary" href="https://github.com/hkirn/Bahnhofsblick-BW/releases">⬇ Kostenlos herunterladen</a>
+      <a class="btn primary" href="https://github.com/hkirn/Bahnhofsblick-BW/releases/latest">⬇ Kostenlos herunterladen</a>
       <a class="btn secondary" href="https://github.com/hkirn/Bahnhofsblick-BW">Quellcode auf GitHub</a>
     </div>
     <div class="platforms">
@@ -329,7 +432,7 @@ footer p { margin: 4px 0; }
     <p class="caption" style="text-align:center">Screenshots von einem echten MG4 Electric unter Sailfish OS 5; die Fahrgestellnummer ist unkenntlich gemacht.</p>
 
     <div class="cta">
-      <a class="btn primary" href="https://github.com/hkirn/Wattfish-MG/releases">⬇ Aktuelle Version herunterladen</a>
+      <a class="btn primary" href="https://github.com/hkirn/Wattfish-MG/releases/latest">⬇ Aktuelle Version herunterladen</a>
       <a class="btn secondary" href="https://github.com/hkirn/Wattfish-MG">Quellcode auf GitHub</a>
     </div>
     <div class="platforms">
@@ -339,6 +442,21 @@ footer p { margin: 4px 0; }
     </div>
     <p class="note">Wattfish ist ein inoffizielles Projekt und steht in keiner Verbindung zu SAIC Motor, MG oder Jolla.
       Es nutzt eine inoffizielle Schnittstelle, die sich jederzeit ändern kann.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Häufige Fragen</h2>
+    <div class="faq-list">
+      <details><summary>Wie finde ich heraus, ob ein Bahnhof in Baden-Württemberg barrierefrei ist?</summary><p>Mit der kostenlosen App Bahnhofsblick BW: Bahnhof suchen, dann Aufzüge, Rampen, Bahnsteige, Zugänge und Toiletten mit Fotos, Angaben und Kartenposition ansehen. Grundlage ist der offene Datensatz „Barrierefreiheit an BW-Bahnhöfen“ der NVBW.</p></details>
+      <details><summary>Woher stammen die Daten von Bahnhofsblick BW?</summary><p>Aus den offenen Datensätzen „Barrierefreiheit an BW-Bahnhöfen“ und „Haltestellen“ der NVBW (Nahverkehrsgesellschaft Baden-Württemberg), veröffentlicht über MobiData BW unter der Datenlizenz Deutschland – Namensnennung 2.0. Die App lädt sie bei jedem Start direkt von der NVBW.</p></details>
+      <details><summary>Ist Bahnhofsblick BW kostenlos und auf welchen Systemen läuft es?</summary><p>Ja, Bahnhofsblick BW ist kostenlos und Open Source (MIT-Lizenz). Es gibt Installer mit eingebautem Java für Windows (.msi), macOS mit Apple-Prozessor (.dmg) und Linux (.deb, .rpm) sowie JAR-Dateien für alle Systeme.</p></details>
+      <details><summary>Gibt es eine MG-iSMART-App für Sailfish OS?</summary><p>Ja, die inoffizielle Open-Source-App Wattfish. Sie läuft nativ unter Sailfish OS 5 und nutzt das vorhandene MG-iSMART-Konto, um Ladestand und Status abzurufen, das Auto zu klimatisieren und zu ver- oder entriegeln.</p></details>
+      <details><summary>Welche Fahrzeuge unterstützt Wattfish?</summary><p>Fahrzeuge, die über die SAIC-iSmart-Cloud angebunden sind, also MG (getestet mit dem MG4 Electric) und Maxus. Unterstützt werden die Regionen Europa, Australien/Neuseeland, Türkei und Brasilien.</p></details>
+      <details><summary>Ist Wattfish eine offizielle App von MG?</summary><p>Nein. Wattfish ist ein privates Open-Source-Projekt ohne Verbindung zu SAIC Motor, MG oder Jolla und nutzt eine inoffizielle Schnittstelle, die sich jederzeit ändern kann.</p></details>
+    </div>
   </div>
 </section>
 
