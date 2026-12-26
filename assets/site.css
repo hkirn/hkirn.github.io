@@ -151,7 +151,7 @@ section.project.alt { background: var(--surface); border-top: 1px solid var(--bo
 .phone-gallery figcaption { font-size: .9rem; color: var(--muted); margin-top: 14px; }
 
 /* ---------- FAQ ---------- */
-.faq { padding: 24px 0 0; }
+.faq { padding: 96px 0 0; }
 .faq h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin: 0 0 28px; }
 .faq-list { display: grid; gap: 12px; }
 .faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; }
@@ -180,3 +180,13 @@ footer p { margin: 4px 0; }
   nav a.link { display: none; }
   .about .box { padding: 32px; }
 }
+
+/* ---------- Cleanfish theme ---------- */
+.hero h1 .cf {
+  background: linear-gradient(120deg, #0f6a8c, #2fae8f);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.card.cf .more { color: #0b6e5c; }
+.cf-theme .badge, .cf-theme .features .ico { background: #e2f6ef; color: #0b6e5c; }
+.cf-theme .btn.primary { background: linear-gradient(120deg, #0f5f80, #12806a); }
+.cf-theme .btn.primary:hover { filter: brightness(1.07); }

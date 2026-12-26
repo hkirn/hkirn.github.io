@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wattfish – MG iSMART app for Sailfish OS · Bahnhofsblick BW – station accessibility</title>
-<meta name="description" content="Wattfish: free, open-source Sailfish OS app to remote control MG cars (MG4 Electric, MG iSMART, Maxus) – state of charge, climate, seat heating, lock and unlock. Bahnhofsblick BW: photos and accessibility of all railway stations in Baden-Württemberg, Germany.">
+<title>Wattfish (MG iSMART) &amp; Cleanfish (Dreame) for Sailfish OS · Bahnhofsblick BW – station accessibility</title>
+<meta name="description" content="Wattfish: free, open-source Sailfish OS app to remote control MG cars (MG4 Electric, MG iSMART, Maxus) – state of charge, climate, seat heating, lock and unlock. Cleanfish: app for Dreame robot vacuums. Bahnhofsblick BW: photos and accessibility of all railway stations in Baden-Württemberg, Germany.">
 <meta name="author" content="Holger Kirn">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://hkirn.github.io/en/">
@@ -35,11 +35,25 @@
       "@type": "WebPage",
       "@id": "https://hkirn.github.io/en/#webpage",
       "url": "https://hkirn.github.io/en/",
-      "name": "Wattfish & Bahnhofsblick BW – open-source projects by Holger Kirn",
+      "name": "Wattfish, Cleanfish & Bahnhofsblick BW – open-source projects by Holger Kirn",
       "inLanguage": "en",
-      "isPartOf": { "@id": "https://hkirn.github.io/#website" },
-      "about": [{ "@id": "https://hkirn.github.io/#wattfish" }, { "@id": "https://hkirn.github.io/#bahnhofsblick" }],
-      "author": { "@id": "https://hkirn.github.io/#person" }
+      "isPartOf": {
+        "@id": "https://hkirn.github.io/#website"
+      },
+      "about": [
+        {
+          "@id": "https://hkirn.github.io/#wattfish"
+        },
+        {
+          "@id": "https://hkirn.github.io/#bahnhofsblick"
+        },
+        {
+          "@id": "https://hkirn.github.io/#cleanfish"
+        }
+      ],
+      "author": {
+        "@id": "https://hkirn.github.io/#person"
+      }
     },
     {
       "@type": "Person",
@@ -47,7 +61,9 @@
       "name": "Holger Kirn",
       "jobTitle": "Software Engineer (B.Sc.)",
       "url": "https://hkirn.github.io/",
-      "sameAs": ["https://github.com/hkirn"]
+      "sameAs": [
+        "https://github.com/hkirn"
+      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -56,8 +72,11 @@
       "description": "Unofficial Sailfish OS app to remote control connected cars via the SAIC iSmart cloud (MG, e.g. MG4 Electric, and Maxus): state of charge, range, climate control, seat, steering wheel and rear window heating, lock and unlock.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Sailfish OS 5",
-      "softwareVersion": "0.3.1",
-      "inLanguage": ["en", "de"],
+      "softwareVersion": "0.6.1",
+      "inLanguage": [
+        "en",
+        "de"
+      ],
       "isAccessibleForFree": true,
       "license": "https://opensource.org/licenses/MIT",
       "url": "https://hkirn.github.io/en/#wattfish",
@@ -66,23 +85,104 @@
       "image": "https://hkirn.github.io/assets/wattfish/icon.png",
       "screenshot": "https://hkirn.github.io/assets/wattfish/vehicle.jpg",
       "keywords": "MG4, MG iSMART, SAIC, Maxus, Sailfish OS, electric car, pre-conditioning, remote control",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-      "author": { "@id": "https://hkirn.github.io/#person" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@id": "https://hkirn.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hkirn.github.io/#cleanfish",
+      "name": "Cleanfish",
+      "description": "Unofficial Sailfish OS app for Dreame robot vacuums via the Dreamehome cloud: status, control, cleaning mode, map and maintenance.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Sailfish OS 5",
+      "softwareVersion": "0.5.7",
+      "inLanguage": [
+        "en",
+        "de"
+      ],
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://hkirn.github.io/en/#cleanfish",
+      "downloadUrl": "https://github.com/hkirn/cleanfish/releases/latest",
+      "codeRepository": "https://github.com/hkirn/cleanfish",
+      "image": "https://hkirn.github.io/assets/cleanfish/icon.png",
+      "screenshot": "https://hkirn.github.io/assets/cleanfish/main.jpg",
+      "keywords": "Dreame, Dreamehome, L10s Ultra, Sailfish OS, robot vacuum, Saugroboter",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@id": "https://hkirn.github.io/#person"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://hkirn.github.io/en/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "Is there an MG iSMART app for Sailfish OS?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes: Wattfish, an unofficial open-source app. It runs natively on Sailfish OS 5 and uses your existing MG iSMART account to read the state of charge and status, start climate control and lock or unlock the car." } },
-        { "@type": "Question", "name": "Which cars does Wattfish support?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Cars connected through the SAIC iSmart cloud: MG (tested with the MG4 Electric) and Maxus, in the regions Europe, Australia/New Zealand, Turkey and Brazil." } },
-        { "@type": "Question", "name": "How do I install Wattfish?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository." } },
-        { "@type": "Question", "name": "Is Wattfish an official MG app?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time." } },
-        { "@type": "Question", "name": "What is Bahnhofsblick BW?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German." } }
+        {
+          "@type": "Question",
+          "name": "Is there an MG iSMART app for Sailfish OS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: Wattfish, an unofficial open-source app. It runs natively on Sailfish OS 5 and uses your existing MG iSMART account to read the state of charge and status, start climate control and lock or unlock the car."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which cars does Wattfish support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cars connected through the SAIC iSmart cloud: MG (tested with the MG4 Electric) and Maxus, in the regions Europe, Australia/New Zealand, Turkey and Brazil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install Wattfish?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Wattfish an official MG app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Bahnhofsblick BW?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an app for Dreame robot vacuums on Sailfish OS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: Cleanfish, an unofficial open-source app. It uses your existing Dreamehome account, shows status, map and maintenance, and can start, pause and stop a cleaning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which robot vacuums does Cleanfish support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cleanfish is made for Dreame robots in the Dreamehome app. So far only the Dreame L10s Ultra Gen 2 in the region Europe has been tested; other models may show wrong values or refuse commands."
+          }
+        }
       ]
     }
   ]
@@ -95,6 +195,7 @@
   <div class="wrap">
     <a class="brand" href="#top">Holger Kirn</a>
     <a class="link" href="#wattfish">Wattfish</a>
+    <a class="link" href="#cleanfish">Cleanfish</a>
     <a class="link" href="#bahnhofsblick">Bahnhofsblick BW</a>
     <a class="link" href="#faq">FAQ</a>
     <a class="link" href="#about">About</a>
@@ -105,9 +206,9 @@
 <header class="hero" id="top">
   <div class="wrap">
     <span class="eyebrow">Open source · free · MIT licence</span>
-    <h1>Software that makes everyday<br>life easier: <span class="wf">Wattfish</span> &amp; <span class="bb">Bahnhofsblick</span></h1>
-    <p class="lead">Two projects, one idea: make open platforms and open data easy to use – whether it's your car
-      or the railway station down the line.</p>
+    <h1>Software that makes everyday<br>life easier: <span class="wf">Wattfish</span>, <span class="cf">Cleanfish</span> &amp; <span class="bb">Bahnhofsblick</span></h1>
+    <p class="lead">Three projects, one idea: make open platforms and open data easy to use – whether it's your car,
+      your robot vacuum or the railway station down the line.</p>
 
     <div class="cards">
       <a class="card wf" href="#wattfish">
@@ -115,6 +216,14 @@
         <div>
           <h2>Wattfish</h2>
           <p>Pre-heat, lock and check the battery of your MG electric car from your Sailfish OS phone.</p>
+          <span class="more">Learn more →</span>
+        </div>
+      </a>
+      <a class="card cf" href="#cleanfish">
+        <img src="/assets/cleanfish/icon.png" alt="">
+        <div>
+          <h2>Cleanfish</h2>
+          <p>Start, follow and maintain your Dreame robot vacuum from your Sailfish OS phone.</p>
           <span class="more">Learn more →</span>
         </div>
       </a>
@@ -190,8 +299,50 @@
   </div>
 </section>
 
+<!-- ================= Cleanfish ================= -->
+<section class="project cf-theme" id="cleanfish">
+  <div class="wrap">
+    <div class="project-head">
+      <img src="/assets/cleanfish/icon.png" alt="Cleanfish icon">
+      <h2>Cleanfish</h2>
+    </div>
+    <p class="tagline">Your Dreame robot vacuum, controlled from your Sailfish OS phone: start a cleaning, follow its progress and see when filter and brushes are due.</p>
+    <div class="badges"><span class="badge">Sailfish OS 5</span><span class="badge">Dreame / Dreamehome</span><span class="badge">Tested with L10s Ultra Gen 2</span><span class="badge">English &amp; German</span></div>
+
+    <div class="split reverse">
+      <div class="phone-stage">
+        <figure class="phone"><img src="/assets/cleanfish/main.jpg" alt="Cleanfish main page during a cleaning with map, battery level and controls" loading="lazy"></figure>
+        <figure class="phone small"><img src="/assets/cleanfish/map.jpg" alt="Cleanfish map of the home with room names and station" loading="lazy"></figure>
+      </div>
+      <ul class="features">
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3"/></svg></div>
+          <div><strong>Status at a glance</strong><span>Battery, area, duration, station and notes – on the app cover, too.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg></div>
+          <div><strong>Start, pause, back to the station</strong><span>Choose cleaning mode, suction and mop humidity beforehand.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+          <div><strong>Map of your home</strong><span>Rooms, station, robot and the path of the last cleaning.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l7-7M14 4a5 5 0 0 0-3 8l1 1a5 5 0 0 0 8-3l-3 1-3-3z"/></svg></div>
+          <div><strong>Maintenance in view</strong><span>Remaining life of brushes, filter and sensors, plus a guide for cleaning the washboard.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
+          <div><strong>Careful with your data</strong><span>The login is kept encrypted in Sailfish Secrets, the password is never stored. The app only talks to the Dreamehome cloud.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/hkirn/cleanfish/releases/latest">⬇ Download the latest version</a>
+      <a class="btn secondary" href="https://github.com/hkirn/cleanfish">Source code on GitHub</a>
+    </div>
+    <div class="platforms">
+      <span>Sailfish OS 5.x – RPM for aarch64</span>
+      <span>Free software, MIT licence</span>
+      <span>Demo robots to try it without an account</span>
+    </div>
+    <p class="note">Cleanfish is an unofficial project and is not affiliated with Dreame or Jolla. It uses an unofficial interface that may change at any time. The robot has to be set up with the Dreamehome app first. Cloud access is based on <a href="https://github.com/Tasshack/dreame-vacuum">dreame-vacuum</a> by Tasshack.</p>
+  </div>
+</section>
+
 <!-- ================= Bahnhofsblick BW ================= -->
-<section class="project" id="bahnhofsblick">
+<section class="project alt" id="bahnhofsblick">
   <div class="wrap">
     <div class="project-head">
       <img src="/assets/bahnhofsblick/icon.png" alt="Bahnhofsblick icon">
@@ -243,6 +394,8 @@
       <details><summary>How do I install Wattfish?</summary><p>Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository.</p></details>
       <details><summary>Is Wattfish an official MG app?</summary><p>No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time.</p></details>
       <details><summary>What is Bahnhofsblick BW?</summary><p>A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German.</p></details>
+      <details><summary>Is there an app for Dreame robot vacuums on Sailfish OS?</summary><p>Yes: Cleanfish, an unofficial open-source app. It uses your existing Dreamehome account, shows status, map and maintenance, and can start, pause and stop a cleaning.</p></details>
+      <details><summary>Which robot vacuums does Cleanfish support?</summary><p>Cleanfish is made for Dreame robots in the Dreamehome app. So far only the Dreame L10s Ultra Gen 2 in the region Europe has been tested; other models may show wrong values or refuse commands.</p></details>
     </div>
   </div>
 </section>
@@ -255,12 +408,14 @@
         <h2>About me</h2>
         <p>I'm Holger Kirn, a software engineer (B.Sc.) from Germany, and in my spare time I build software I want
           to use myself. Bahnhofsblick started in 2022 as a learning project and got a big facelift in 2026.
-          Wattfish exists because there was no app for my electric car on Sailfish OS.</p>
+          Wattfish exists because there was no app for my electric car on Sailfish OS.
+          Cleanfish for the robot vacuum followed in late 2026.</p>
         <p>Ideas, bug reports and contributions are very welcome – the easiest way is a GitHub issue.</p>
       </div>
       <div class="cta" style="margin-top:0; flex-direction:column; align-items:stretch">
         <a class="btn secondary" href="https://github.com/hkirn">GitHub profile @hkirn</a>
         <a class="btn secondary" href="https://github.com/hkirn/Wattfish-MG/issues">Feedback on Wattfish</a>
+        <a class="btn secondary" href="https://github.com/hkirn/cleanfish/issues">Feedback on Cleanfish</a>
         <a class="btn secondary" href="https://github.com/hkirn/Bahnhofsblick-BW/issues">Feedback on Bahnhofsblick</a>
       </div>
     </div>
@@ -273,7 +428,7 @@
     <p>Bahnhofsblick uses the NVBW datasets "Barrierefreiheit an BW-Bahnhöfen" and "Haltestellen"
       (<a href="https://www.govdata.de/dl-de/by-2-0">Data licence Germany – attribution – 2.0</a>) and map data
       © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
-    <p>MG, iSMART and Sailfish OS are trademarks of their respective owners.</p>
+    <p>MG, iSMART, Dreame, Dreamehome and Sailfish OS are trademarks of their respective owners.</p>
     <p><a href="/impressum.html" hreflang="de">Legal notice &amp; privacy (Impressum, in German)</a></p>
   </div>
 </footer>
