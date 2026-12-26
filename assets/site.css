@@ -165,6 +165,12 @@ section.project.alt { background: var(--surface); border-top: 1px solid var(--bo
   display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center;
 }
 .about h2 { margin-top: 0; font-size: 2rem; }
+.about .me { display: flex; align-items: center; gap: 24px; margin-bottom: 20px; }
+.about .me img { width: 132px; height: 132px; border-radius: 50%; border: 3px solid rgba(255, 255, 255, .3); flex: none; }
+.about .me h2 { margin: 0; }
+.about .wide { grid-column: 1 / -1; margin: 0; }
+.about .wide img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.about .wide figcaption { font-size: .9rem; color: rgba(255, 255, 255, .75); margin-top: 10px; }
 .about p { color: rgba(255, 255, 255, .85); }
 .about a { color: #9fd8ff; }
 .about .btn.secondary { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .25); }
