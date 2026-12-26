@@ -164,7 +164,7 @@
           "name": "What is Bahnhofsblick BW?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German."
+            "text": "A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, plus about 14,000 bus and light rail stops, based on open data from NVBW / MobiData BW. Its user interface is in German."
           }
         },
         {
@@ -255,20 +255,22 @@
 
     <div class="split reverse">
       <div class="phone-stage">
-        <figure class="phone"><img src="/assets/wattfish/vehicle.jpg" alt="Wattfish vehicle page: state of charge 82 %, range, access buttons and status" loading="lazy"></figure>
+        <figure class="phone"><img src="/assets/wattfish/vehicle.jpg" alt="Wattfish vehicle page: state of charge 73 %, range, access buttons and status" loading="lazy"></figure>
         <figure class="phone small"><img src="/assets/wattfish/climate.jpg" alt="Wattfish climate and heating page with temperature, fan speed and heating switches" loading="lazy"></figure>
       </div>
       <ul class="features">
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M13 9l-3 3h4l-3 3"/></svg></div>
-          <div><strong>Charge &amp; range</strong><span>Battery level, range and charging state – right on the app cover, too.</span></div></li>
+          <div><strong>Charging &amp; range</strong><span>Battery level, range, charging power and remaining time, on the app cover, too. Start and stop charging.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/></svg></div>
           <div><strong>Pre-conditioning</strong><span>Pick a target temperature and fan speed, defrost the windscreen.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21c0-4 3-4 3-8S7 9 7 5M12 21c0-4 3-4 3-8s-3-4-3-8M17 21c0-4 3-4 3-8s-3-4-3-8"/></svg></div>
           <div><strong>Seat, steering wheel &amp; rear window heating</strong><span>In levels, as far as your car supports it.</span></div></li>
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><strong>Where is the car?</strong><span>Last known position on the map, ready to open in your map app.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
           <div><strong>Lock, unlock, tailgate</strong><span>Opening can be protected by your own security code, with lockout after wrong attempts.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
-          <div><strong>Your data stays yours</strong><span>No middleman server: the app only talks to the manufacturer's cloud.</span></div></li>
+          <div><strong>Your data stays yours</strong><span>No middleman server: just the manufacturer's cloud and, if switched on, the OpenStreetMap map. The password is kept encrypted in Sailfish Secrets.</span></div></li>
       </ul>
     </div>
 
@@ -361,10 +363,12 @@
         <p class="caption">Lauffen (Neckar) station – photo: NVBW, dataset "Barrierefreiheit an BW-Bahnhöfen" (dl-de/by-2-0)</p>
       </div>
       <ul class="features">
+        <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+          <div><strong>Stations and stops</strong><span>About 1,100 railway stations and 14,000 bus and light rail stops, searchable by name, town or district.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg></div>
           <div><strong>Photos, not spreadsheets</strong><span>Platforms, elevators, ramps, toilets and entrances as they really look.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="2"/><path d="M12 9v5h4l2 5"/><path d="M8 13a5 5 0 1 0 7 6"/></svg></div>
-          <div><strong>Accessibility at a glance</strong><span>Step-free access, elevators, platform height, tactile guidance and more.</span></div></li>
+          <div><strong>Accessibility at a glance</strong><span>A short summary lists platforms, elevators, ramps, stairs, toilet and announcements, with the details below.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
           <div><strong>Everything on the map</strong><span>Each facility with its exact position on OpenStreetMap.</span></div></li>
         <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h5l3 8M9 9h3"/></svg></div>
@@ -380,6 +384,7 @@
     <div class="platforms">
       <span>Installers for Windows, macOS and Linux – Java included</span>
       <span>No sign-up, no ads</span>
+      <span>Also starts offline with the saved data</span>
     </div>
   </div>
 </section>
@@ -393,7 +398,7 @@
       <details><summary>Which cars does Wattfish support?</summary><p>Cars connected through the SAIC iSmart cloud: MG (tested with the MG4 Electric) and Maxus, in the regions Europe, Australia/New Zealand, Turkey and Brazil.</p></details>
       <details><summary>How do I install Wattfish?</summary><p>Download the RPM for your phone (aarch64, armv7hl or i486) from the GitHub releases page, enable developer mode on the phone and install it with pkcon, or use the deploy.sh script from the repository.</p></details>
       <details><summary>Is Wattfish an official MG app?</summary><p>No. Wattfish is a private open-source project, not affiliated with SAIC Motor, MG or Jolla. It uses an unofficial API that may change at any time.</p></details>
-      <details><summary>What is Bahnhofsblick BW?</summary><p>A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, based on open data from NVBW / MobiData BW. Its user interface is in German.</p></details>
+      <details><summary>What is Bahnhofsblick BW?</summary><p>A free desktop app for Windows, macOS and Linux that shows photos, map positions and accessibility details (elevators, step-free access, platforms, toilets, parking, bike racks) of all railway stations in Baden-Württemberg, Germany, plus about 14,000 bus and light rail stops, based on open data from NVBW / MobiData BW. Its user interface is in German.</p></details>
       <details><summary>Is there an app for Dreame robot vacuums on Sailfish OS?</summary><p>Yes: Cleanfish, an unofficial open-source app. It uses your existing Dreamehome account, shows status, map and maintenance, and can start, pause and stop a cleaning.</p></details>
       <details><summary>Which robot vacuums does Cleanfish support?</summary><p>Cleanfish is made for Dreame robots in the Dreamehome app. So far only the Dreame L10s Ultra Gen 2 in the region Europe has been tested; other models may show wrong values or refuse commands.</p></details>
     </div>
@@ -425,7 +430,7 @@
 <footer>
   <div class="wrap">
     <p>© Holger Kirn · The projects are released under the MIT licence and provided without warranty.</p>
-    <p>Bahnhofsblick uses the NVBW datasets "Barrierefreiheit an BW-Bahnhöfen" and "Haltestellen"
+    <p>Bahnhofsblick uses the NVBW datasets "Barrierefreiheit an BW-Bahnhöfen" and "Barrierefreiheit an BW-Haltestellen"
       (<a href="https://www.govdata.de/dl-de/by-2-0">Data licence Germany – attribution – 2.0</a>) and map data
       © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
     <p>MG, iSMART, Dreame, Dreamehome and Sailfish OS are trademarks of their respective owners.</p>

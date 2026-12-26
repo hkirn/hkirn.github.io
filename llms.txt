@@ -6,7 +6,7 @@
 
 - Zweck: Bahnhöfe in Baden-Württemberg vor der Reise ansehen – Bahnsteige, Aufzüge, Rampen, Treppen, Zugänge, Toiletten, Fahrkartenautomaten, Parkplätze, Fahrradabstellanlagen (B+R), Leihräder; jeweils mit Fotos, Angaben und Position auf OpenStreetMap.
 - Zielgruppen: mobilitätseingeschränkte Reisende (Rollstuhl, Kinderwagen, Gepäck), Pendler, Mitarbeitende von Bahn und Verkehrsverbünden, Bahnfans.
-- Daten: offene Datensätze „Barrierefreiheit an BW-Bahnhöfen“ und „Haltestellen“ der NVBW / MobiData BW (Datenlizenz Deutschland – Namensnennung 2.0), direkt von der NVBW geladen, lokal gespeichert und beim Start auf Aktualität geprüft; keine eigenen Server, keine Anmeldung, keine Werbung.
+- Daten: offene Datensätze „Barrierefreiheit an BW-Bahnhöfen“ (rund 1.100 Bahnhöfe) und „Barrierefreiheit an BW-Haltestellen“ (rund 14.000 Bus- und Stadtbahnhaltestellen) der NVBW / MobiData BW (Datenlizenz Deutschland – Namensnennung 2.0), direkt von der NVBW geladen, lokal gespeichert und beim Start auf Aktualität geprüft, dadurch auch offline startbar; keine eigenen Server, keine Anmeldung, keine Werbung.
 - Plattformen: Windows (.msi), macOS mit Apple-Prozessor (.dmg), Linux (.deb, .rpm) – Installer mit eingebautem Java; außerdem JAR-Dateien für alle Systeme (Java 17+). Oberfläche auf Deutsch.
 - Früherer Name: SimpleOpenDataViewerFx (bis Version 0.9.0).
 - [Projektbeschreibung](https://hkirn.github.io/#bahnhofsblick)
@@ -15,10 +15,10 @@
 
 ## Wattfish
 
-- Zweck: vernetztes Auto vom Sailfish-OS-Smartphone aus steuern – Ladestand, Reichweite und Status abrufen; Klimatisierung mit Wunschtemperatur, Enteisen; Sitz-, Lenkrad- und Heckscheibenheizung; Verriegeln, Entriegeln, Heckklappe öffnen (optional mit Sicherheitscode). Anzeige auch auf dem App-Cover.
+- Zweck: vernetztes Auto vom Sailfish-OS-Smartphone aus steuern – Ladestand, Reichweite und Status abrufen; Klimatisierung mit Wunschtemperatur, Enteisen; Sitz-, Lenkrad- und Heckscheibenheizung; Verriegeln, Entriegeln, Heckklappe öffnen (optional mit Sicherheitscode); Laden starten und stoppen; letzte Position auf der Karte. Anzeige auch auf dem App-Cover.
 - Fahrzeuge: MG (getestet mit MG4 Electric) und Maxus mit MG-iSMART-Konto; Regionen Europa, Australien/Neuseeland, Türkei, Brasilien.
 - Plattform: Sailfish OS 5.x, RPM-Pakete für aarch64, armv7hl und i486. Oberfläche Deutsch und Englisch. Mit Kommandozeilenwerkzeug `wattfish-cli`.
-- Datenschutz: Zugangsdaten bleiben auf dem Telefon, Kommunikation nur mit der Cloud des Herstellers.
+- Datenschutz: Passwort verschlüsselt in Sailfish Secrets; Kommunikation nur mit der Cloud des Herstellers und, falls eingeschaltet, mit OpenStreetMap für die Karte.
 - Hinweis: inoffiziell, keine Verbindung zu SAIC Motor, MG oder Jolla.
 - [Projektbeschreibung](https://hkirn.github.io/#wattfish)
 - [Download (neueste Version)](https://github.com/hkirn/Wattfish-MG/releases/latest)
